@@ -1,6 +1,6 @@
 # MyDevStack
 
-> **Local AWS Control Panel** — MyDevStack is the UI only (Vue frontend + Go proxy). It ships no emulator; point it at any AWS-compatible local endpoint you already run. Create, edit, and delete resources across **25+ AWS services**. No AWS account required.
+> **Local AWS Control Panel + MCP Server** — MyDevStack is the UI only (Vue frontend + Go proxy). It ships no emulator; point it at any AWS-compatible local endpoint you already run. Create, edit, and delete resources across **27 AWS services**, and expose **410 MCP tools** to AI agents via an opt-in Streamable HTTP server at `http://127.0.0.1:8082/mcp` (`MCP_ENABLED=true`). No AWS account required.
 
 This repository hosts the [MyDevStack](https://github.com/my-devstack/mydevstack) landing page at **[my-devstack.github.io](https://my-devstack.github.io)**.
 
